@@ -2,12 +2,14 @@
 Youtube video Link:
 
 <h1>To build Docker container</h1>
-docker build -t namanrajani/react_app:v2 .
+docker build -t namanrajani/react_app:v2
 docker push namanrajani/react_app:v2
 
 ![WhatsApp Image 2025-03-13 at 09 32 34](https://github.com/user-attachments/assets/139bddbc-215c-4388-ab7d-630265164437)
 
+![WhatsApp Image 2025-03-13 at 09 32 29](https://github.com/user-attachments/assets/ad9a64c6-c325-4695-a307-44d2eb6804ab)
 
+![WhatsApp Image 2025-03-13 at 09 32 24](https://github.com/user-attachments/assets/81ee831d-9aea-4e93-a315-13f35549c1ca)
 
 <h1>Project-1-Part-3</h1>
 
