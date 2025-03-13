@@ -16,6 +16,7 @@ docker push namanrajani/react_app:v2
 YouTube Video Link:
 
 <h3>S3 Bucket</h3>
+https://project1-static-buiild-cs651.s3.ap-south-1.amazonaws.com/index.html
 <h3>Website image</h3>
 
 ![WhatsApp Image 2025-03-13 at 09 32 21](https://github.com/user-attachments/assets/dd623586-461b-4110-a8d7-348fa34816d8)
