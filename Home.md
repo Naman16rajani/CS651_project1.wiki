@@ -17,7 +17,8 @@ YouTube Video Link:
 
 <h3>S3 Bucket</h3>
 https://project1-static-buiild-cs651.s3.ap-south-1.amazonaws.com/index.html
-![WhatsApp Image 2025-03-13 at 10 16 04](https://github.com/user-attachments/assets/3b241652-6001-4fc5-97e4-ac138a4f92a7)
+
+![WhatsApp Image 2025-03-13 at 10 16 04](https://github.com/user-attachments/assets/f0356ce2-7d9a-44e4-85fb-4910f0abd23e)
 
 
 
