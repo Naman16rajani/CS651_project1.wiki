@@ -22,7 +22,7 @@ docker push namanrajani/react_app:v2
 
 ![WhatsApp Image 2025-03-13 at 09 32 21](https://github.com/user-attachments/assets/dd623586-461b-4110-a8d7-348fa34816d8)
 
-<h2>Youtube link (part 1 and 2)</h2>: <a href="https://youtu.be/BQQZE2v3u3c?si=FwiwCHhT9oxx4VD8">Youtube<a/>
+<h2>Youtube link (part 1 and 2):</h2> <a href="https://youtu.be/BQQZE2v3u3c?si=FwiwCHhT9oxx4VD8">Youtube<a/>
 
 <h1>Special Issue 1 and 2</h1>
 <b>Special Issue 1:</b><br/>
