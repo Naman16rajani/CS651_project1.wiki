@@ -14,7 +14,7 @@ docker push namanrajani/react_app:v2
 <h1>Project-1-Part-3</h1>
 
 <h3>S3 Bucket</h3>
-https://project1-static-buiild-cs651.s3.ap-south-1.amazonaws.com/index.html
+<a  href="https://project1-static-buiild-cs651.s3.ap-south-1.amazonaws.com/index.html">S3</a>
 
 ![WhatsApp Image 2025-03-13 at 10 16 04](https://github.com/user-attachments/assets/f0356ce2-7d9a-44e4-85fb-4910f0abd23e)
 
