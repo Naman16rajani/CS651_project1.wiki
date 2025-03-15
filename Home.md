@@ -1,5 +1,5 @@
 <h1>Project-1-Part-2</h1>
-Youtube video Link:
+Youtube video Link: https://youtu.be/BQQZE2v3u3c
 
 <h1>To build Docker container</h1>
 docker build -t namanrajani/react_app:v2<br/>
@@ -12,8 +12,6 @@ docker push namanrajani/react_app:v2
 ![WhatsApp Image 2025-03-13 at 09 32 24](https://github.com/user-attachments/assets/81ee831d-9aea-4e93-a315-13f35549c1ca)
 
 <h1>Project-1-Part-3</h1>
-
-YouTube Video Link:
 
 <h3>S3 Bucket</h3>
 https://project1-static-buiild-cs651.s3.ap-south-1.amazonaws.com/index.html
